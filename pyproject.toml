@@ -29,7 +29,7 @@ classifiers = [
 ]
 dependencies = [
     "unidecode>=1.3",   # GPL — drives Chinese pinyin, Cyrillic, Arabic fallback
-    "nameparser>=1.1",  # HumanNameParser fallback for low-confidence Latin names
+    "nameparser>=1.1,<3",  # 3.0 removed HumanName, used by the low-confidence fallback
 ]
 
 [project.optional-dependencies]
